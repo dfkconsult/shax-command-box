@@ -1,0 +1,14 @@
+[package]
+name = "scb"
+version = "0.1.0"
+edition = "2021"
+description = "Shax Command Box - Plain-English verb shell for Debian/Ubuntu systems, (c) DFPK 2026"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+reedline = { version = "0.38", features = ["external_printer"] }
+nu-ansi-term = "0.50"
+colored = "2.1"
+dirs = "5.0"
+serde_json = "1.0"
+libc = "0.2"
