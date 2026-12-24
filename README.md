@@ -1,8 +1,8 @@
-# Shax Command Box (`scb`)
+# Shax Command Box (`SCB`)
 
-**The Linux User Shell - Dedicated to Beginners and Switchers**
+**Fixing well known issues without complex commandos, without the complex standard terminal**
 
-`scb` is a friendly, plain-English command-line shell built in Rust for people who are new to Linux or switching from Windows or macOS. Instead of forcing you to memorize cryptic flags, man-pages, or complex pipelines, `scb` gives you simple **Verb + Noun** commands for everyday tasks and common system problems. Currently it's optimized for Debian based systems. 
+`SCB` is a friendly, plain-English command-line tool for people who are new to Linux, switching from Windows or common endusers. Instead of forcing you to memorize cryptic flags, man-pages, or complex pipelines, `scb` gives you simple **Verb + Noun** commands for everyday tasks and common system problems. Currently it's optimized for Debian based systems. 
 
 ---
 
